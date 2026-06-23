@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>브이씨텍(VCTech) 홈페이지 요약</title>
+  <style>
+    @page {
+      size: A4 landscape;
+      margin: 8mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      background: #e8e8e8;
+      display: flex;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .page {
+      width: 297mm;
+      min-height: 210mm;
+      background: #fff;
+      border: 3px solid #1a1a2e;
+      padding: 7mm;
+      display: flex;
+      flex-direction: column;
+      gap: 3mm;
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 3px solid #1a1a2e;
+      padding-bottom: 2.5mm;
+    }
+
+    header h1 {
+      font-size: 20pt;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      font-size: 12pt;
+      color: #444;
+      margin-top: 1.5mm;
+    }
+
+    .grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 3mm;
+    }
+
+    .panel {
+      border: 2.5px solid #1a1a2e;
+      border-radius: 4px;
+      padding: 3mm;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      background: #fafafa;
+      overflow: hidden;
+    }
+
+    .panel-num {
+      position: absolute;
+      top: 2mm;
+      left: 2mm;
+      width: 8mm;
+      height: 8mm;
+      background: #1a1a2e;
+      color: #fff;
+      font-size: 11pt;
+      font-weight: bold;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .scene {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 16mm;
+      font-size: 32pt;
+      line-height: 1;
+      filter: grayscale(10%);
+    }
+
+    .bubble {
+      flex: 1;
+      background: #fff;
+      border: 2px solid #1a1a2e;
+      border-radius: 12px;
+      padding: 3mm 3.5mm;
+      font-size: 12.5pt;
+      line-height: 1.5;
+      position: relative;
+      margin-top: 1.5mm;
+    }
+
+    .bubble::before {
+      content: "";
+      position: absolute;
+      top: -7px;
+      left: 20px;
+      width: 12px;
+      height: 12px;
+      background: #fff;
+      border-left: 2px solid #1a1a2e;
+      border-top: 2px solid #1a1a2e;
+      transform: rotate(45deg);
+    }
+
+    .bubble strong {
+      display: block;
+      font-size: 14.5pt;
+      margin-bottom: 1.5mm;
+      color: #0d47a1;
+    }
+
+    .bubble em {
+      font-style: normal;
+      font-size: 11pt;
+      color: #555;
+    }
+
+    .caption {
+      font-size: 10pt;
+      color: #666;
+      text-align: center;
+      margin-top: 1.5mm;
+      font-style: italic;
+    }
+
+    footer {
+      border-top: 2px solid #1a1a2e;
+      padding-top: 2mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10.5pt;
+      color: #333;
+    }
+
+    .motto {
+      font-weight: bold;
+      color: #0d47a1;
+      font-size: 12pt;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+
+      .page {
+        border: none;
+        width: 100%;
+        min-height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <h1>🚄 (주)브이씨텍 VCTech — 홈페이지 요약</h1>
+      <p>www.vctech.co.kr · 철도·모빌리티 전장품 전문기업</p>
+    </header>
+
+    <section class="grid">
+      <div class="panel">
+        <span class="panel-num">1</span>
+        <div class="scene">🏢</div>
+        <div class="bubble">
+          <strong>「안녕! 브이씨텍이야!」</strong>
+          2002년 설립 · 경기 군포 본사<br />
+          철도·전기차용 전력변환·제어장치 전문<br />
+          <em>대표 이인석 · TEL 031-477-5050</em>
+        </div>
+        <p class="caption">회사개요 · 대표인사말 · 경영이념</p>
+      </div>
+
+      <div class="panel">
+        <span class="panel-num">2</span>
+        <div class="scene">🧠⚡</div>
+        <div class="bubble">
+          <strong>「전장품 = 철도차량의 두뇌!」</strong>
+          신호·제어·구동을 총괄하는 핵심 부품<br />
+          현대로템 1차 협력사로 20년+ 함께 성장<br />
+          <em>기초기술 + R&D + 맞춤형 생산</em>
+        </div>
+        <p class="caption">철도차량 전장품 스페셜리스트</p>
+      </div>
+
+      <div class="panel">
+        <span class="panel-num">3</span>
+        <div class="scene">🔧</div>
+        <div class="bubble">
+          <strong>「이걸 만들어!」</strong>
+          추진 인버터(VVVF) · TCMS(열차종합제어)<br />
+          보조전원(SIV/APU) · 신호(ATP/ATO)<br />
+          LED조명 · 배터리팩 · 엔코더 · 센서 등
+        </div>
+        <p class="caption">제품: 지하철·고속철·자기부상·AGV</p>
+      </div>
+
+      <div class="panel">
+        <span class="panel-num">4</span>
+        <div class="scene">🌍🚇</div>
+        <div class="bubble">
+          <strong>「전국·전 세계로 달려!」</strong>
+          대구·부산·서울 지하철, 인천공항철도<br />
+          터키·캐나다·뉴질랜드·카이로·대만·GTX-A…<br />
+          <em>현대로템과 수많은 프로젝트 진행 중</em>
+        </div>
+        <p class="caption">주요연혁 · 글로벌 납품 실적</p>
+      </div>
+
+      <div class="panel">
+        <span class="panel-num">5</span>
+        <div class="scene">🚌🔋</div>
+        <div class="bubble">
+          <strong>「철도에서 모빌리티로!」</strong>
+          전기버스 · 골프카 · NEV · UTV · 전동스쿠터<br />
+          AC 인버터·모터 구동시스템<br />
+          <em>하이브리드 배터리팩 등 신기술 R&D</em>
+        </div>
+        <p class="caption">친환경 차량 사업 확장</p>
+      </div>
+
+      <div class="panel">
+        <span class="panel-num">6</span>
+        <div class="scene">🎯</div>
+        <div class="bubble">
+          <strong>「도전 · 극복 · 행복」</strong>
+          연구인력 50%+ · 국내외 특허 35건+<br />
+          세계 최고의 철도·전기차 전장품 기업을 목표!<br />
+          <em>부산 기장 생산기지(2026~) 확장 예정</em>
+        </div>
+        <p class="caption">경영이념 · 미래 비전</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>출처: www.vctech.co.kr (회사소개·제품·연혁)</span>
+      <span class="motto">도전 · 극복 · 행복 — VCTech</span>
+    </footer>
+  </article>
+</body>
+</html>
